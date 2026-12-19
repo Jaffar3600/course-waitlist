@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CourseWaitlist.Cli/CourseWaitlist.Cli.csproj" />
+    <Project Path="src/CourseWaitlist.Core/CourseWaitlist.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CourseWaitlist.Tests/CourseWaitlist.Tests.csproj" />
+  </Folder>
+</Solution>
